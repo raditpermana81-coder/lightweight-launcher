@@ -1,0 +1,30 @@
+{
+    "timestamp_utc":  "2026-11-25T21:36:44Z",
+    "device_serial":  "13313704A7002002",
+    "package_name":  "com.lightweight.launcher",
+    "activity_name":  "com.lightweight.launcher.ui.MainActivity",
+    "apk_path":  "C:\\Users\\DFG\\.gemini\\antigravity\\scratch\\lightweight_launcher\\app\\build\\outputs\\apk\\release\\app-release.apk",
+    "tier":  "1",
+    "filter_id":  "T1-F1-02",
+    "counts":  {
+                   "total":  1,
+                   "passed":  1,
+                   "failed":  0,
+                   "errors":  0,
+                   "skipped":  0
+               },
+    "results":  [
+                    {
+                        "id":  "T1-F1-02",
+                        "tier":  1,
+                        "feature":  "F1",
+                        "title":  "Release APK footprint meets \u003c 500 KB budget",
+                        "action":  "Test-T1-F1-ApkFootprintBudget",
+                        "status":  "PASS",
+                        "duration_ms":  31,
+                        "message":  "APK size = 67917 bytes (\u003c 512000 limit, vs 2950270 baseline)",
+                        "details":  "APK size = 67917 bytes (\u003c 512000 limit, vs 2950270 baseline)",
+                        "timestamp_utc":  "2026-11-25T21:36:44Z"
+                    }
+                ]
+}

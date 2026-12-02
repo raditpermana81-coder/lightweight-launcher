@@ -1,0 +1,12 @@
+﻿[2026-11-25T21:32:39Z][INFO] Starting E2E execution: Tier=1 FilterId='T1-F1-02' Cases=1
+[2026-11-25T21:32:39Z][INFO] Running [T1-F1-02] Test-T1-F1-ApkFootprintBudget...
+[2026-11-25T21:32:39Z][INFO] Result [T1-F1-02] PASS (30ms): APK size = 67917 bytes (< 512000 limit, vs 2950270 baseline)
+[2026-11-25T21:32:39Z][INFO] Completed: PASS=1 FAIL=0 ERROR=0 SKIP=0 | Report: C:\Users\DFG\.gemini\antigravity\scratch\lightweight_launcher\e2e\results\summary.md
+[2026-11-25T21:34:13Z][INFO] Starting E2E execution: Tier=1 FilterId='T1-F1-02' Cases=1
+[2026-11-25T21:34:13Z][INFO] Running [T1-F1-02] Test-T1-F1-ApkFootprintBudget...
+[2026-11-25T21:34:13Z][INFO] Result [T1-F1-02] PASS (32ms): APK size = 67917 bytes (< 512000 limit, vs 2950270 baseline)
+[2026-11-25T21:34:13Z][INFO] Completed: PASS=1 FAIL=0 ERROR=0 SKIP=0 | Report: C:\Users\DFG\.gemini\antigravity\scratch\lightweight_launcher\e2e\results\summary.md
+[2026-11-25T21:36:44Z][INFO] Starting E2E execution: Tier=1 FilterId='T1-F1-02' Cases=1
+[2026-11-25T21:36:44Z][INFO] Running [T1-F1-02] Test-T1-F1-ApkFootprintBudget...
+[2026-11-25T21:36:44Z][INFO] Result [T1-F1-02] PASS (31ms): APK size = 67917 bytes (< 512000 limit, vs 2950270 baseline)
+[2026-11-25T21:36:45Z][INFO] Completed: PASS=1 FAIL=0 ERROR=0 SKIP=0 | Report: C:\Users\DFG\.gemini\antigravity\scratch\lightweight_launcher\e2e\results\summary.md
